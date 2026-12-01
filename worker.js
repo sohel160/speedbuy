@@ -37,7 +37,7 @@ proxies:
   - { name: proxy8, type: http, server: 182.48.65.221, port: 9890 }
   - { name: proxy9, type: http, server: 103.115.242.109, port: 2610 }
   - { name: proxy10, type: http, server: 114.130.99.200, port: 2610 }
-  - { name: proxy11, type: http, server: 103.115.242.37., port: 4742 }
+  - { name: proxy11, type: http, server: 203.188.252.228., port: 11311 }
   - { name: proxy12, type: http, server: 103.115.242.97, port: 2610 }
   - { name: proxy13, type: http, server: 103.115.242.101, port: 2610 }
   - { name: proxy14, type: http, server: 114.130.99.200, port: 2610 }
