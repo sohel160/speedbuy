@@ -35,14 +35,14 @@ proxies:
   - { name: proxy6, type: http, server: 182.48.78.114, port: 4742 }
   - { name: proxy7, type: http, server: 182.48.78.114, port: 4742 }
   - { name: proxy8, type: http, server: 182.48.65.221, port: 9890 }
-  - { name: proxy1, type: http, server: 103.115.242.109, port: 2610 }
-  - { name: proxy2, type: http, server: 114.130.99.200, port: 2610 }
-  - { name: proxy3, type: http, server: 103.115.242.37., port: 4742 }
-  - { name: proxy4, type: http, server: 103.115.242.97, port: 2610 }
-  - { name: proxy5, type: http, server: 103.115.242.101, port: 2610 }
-  - { name: proxy6, type: http, server: 114.130.99.200, port: 2610 }
-  - { name: proxy7, type: http, server: 103.115.242.129, port: 2610 }
-  - { name: proxy8, type: http, server: 180.149.232.127, port: 2610 } 
+  - { name: proxy9, type: http, server: 103.115.242.109, port: 2610 }
+  - { name: proxy10, type: http, server: 114.130.99.200, port: 2610 }
+  - { name: proxy11, type: http, server: 103.115.242.37., port: 4742 }
+  - { name: proxy12, type: http, server: 103.115.242.97, port: 2610 }
+  - { name: proxy13, type: http, server: 103.115.242.101, port: 2610 }
+  - { name: proxy14, type: http, server: 114.130.99.200, port: 2610 }
+  - { name: proxy15, type: http, server: 103.115.242.129, port: 2610 }
+  - { name: proxy16, type: http, server: 180.149.232.127, port: 2610 } 
 `;
 
       return new Response(proxies, {
