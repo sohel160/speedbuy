@@ -27,22 +27,22 @@ export default {
     if (url.pathname === "/proxies") {
       const proxies = `
 proxies:
-  - { name: proxy1, type: http, server: 182.48.72.8, port: 9890 }
-  - { name: proxy2, type: http, server: 182.48.72.9, port: 9890 }
-  - { name: proxy3, type: http, server: 182.48.65.221, port: 9890 }
-  - { name: proxy4, type: http, server: 182.48.65.220, port: 9890 }
-  - { name: proxy5, type: http, server: 182.48.72.221, port: 5871 }
-  - { name: proxy6, type: http, server: 182.48.78.114, port: 4742 }
-  - { name: proxy7, type: http, server: 182.48.78.114, port: 4742 }
-  - { name: proxy8, type: http, server: 182.48.65.221, port: 9890 }
-  - { name: proxy9, type: http, server: 103.115.242.109, port: 2610 }
-  - { name: proxy10, type: http, server: 114.130.99.200, port: 2610 }
-  - { name: proxy11, type: http, server: 203.188.252.228, port: 11311 }
-  - { name: proxy12, type: http, server: 103.115.242.97, port: 2610 }
-  - { name: proxy13, type: http, server: 103.115.242.101, port: 2610 }
-  - { name: proxy14, type: http, server: 114.130.99.200, port: 2610 }
-  - { name: proxy15, type: http, server: 103.115.242.129, port: 2610 }
-  - { name: proxy16, type: http, server: 180.149.232.127, port: 2610 } 
+  - { name: proxy1, type: http, server: 182.48.72.8, port:  }
+  - { name: proxy2, type: http, server: 182.48.72.9, port:  }
+  - { name: proxy3, type: http, server: 182.48.65.221, port:  }
+  - { name: proxy4, type: http, server: 182.48.65.220, port:  }
+  - { name: proxy5, type: http, server: 182.48.72.221, port:  }
+  - { name: proxy6, type: http, server: 182.48.78.114, port:  }
+  - { name: proxy7, type: http, server: 182.48.78.114, port:  }
+  - { name: proxy8, type: http, server: 182.48.65.221, port:  }
+  - { name: proxy9, type: http, server: 103.115.242.109, port:  }
+  - { name: proxy10, type: http, server: 114.130.99.200, port:  }
+  - { name: proxy11, type: http, server: 203.188.252.228, port:  }
+  - { name: proxy12, type: http, server: 103.115.242.97, port:  }
+  - { name: proxy13, type: http, server: 103.115.242.101, port:  }
+  - { name: proxy14, type: http, server: 114.130.99.200, port:  }
+  - { name: proxy15, type: http, server: 103.115.242.129, port:  }
+  - { name: proxy16, type: http, server: 180.149.232.127, port:  } 
 `;
 
       return new Response(proxies, {
